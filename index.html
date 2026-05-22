@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>迷你世界</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="top-panel">
+      <h1>🏡 迷你世界</h1>
+      <div id="save-controls">
+        <select id="slot-select">
+          <option value="0">存档 1</option>
+          <option value="1">存档 2</option>
+          <option value="2">存档 3</option>
+        </select>
+        <button id="btn-reset">🎲 重置</button>
+        <button id="btn-clear">🗑️ 清空</button>
+      </div>
+    </div>
+    <div id="toolbar"></div>
+    <canvas id="minimap" width="160" height="160"></canvas>
+    <div id="tutorial">
+      <p>🖱️ 拖拽旋转 &nbsp;|&nbsp; 滚轮缩放 &nbsp;|&nbsp; 点击放置</p>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
